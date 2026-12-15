@@ -1,0 +1,25 @@
+#python
+
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Vitual environment
+.venv/
+venv/
+env/
+
+#Environment variables
+.env
+.env.*
+
+# VS Code
+.vscode/
+
+#Tests
+.pytest_cache/
+.coverage
+
+# Build
+build/
+dist/
